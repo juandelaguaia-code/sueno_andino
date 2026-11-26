@@ -1,0 +1,10 @@
+# URLs antiguas (equivalente a docker/nginx.conf)
+/index /  301
+/Nosotros.html /nosotros 301
+/Experiencia.html /experiencia 301
+/Charlas.html /charlas 301
+/Educacion.html /educacion 301
+/Alianzas.html /alianzas 301
+/Imagenes.html /charlas 301
+/Blog.html /blog 301
+/Blog%20Post.html /blog 301

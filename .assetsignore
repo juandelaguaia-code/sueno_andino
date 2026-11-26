@@ -1,0 +1,10 @@
+.git
+.gitignore
+.dockerignore
+.assetsignore
+.wrangler
+node_modules
+README.md
+Dockerfile
+docker
+wrangler.jsonc
