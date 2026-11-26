@@ -2,8 +2,13 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "sueno-andino",
   "compatibility_date": "2026-11-01",
+  "workers_dev": true,
   "assets": {
     "directory": ".",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    { "pattern": "xn--sueoandino-v9a.org", "custom_domain": true },
+    { "pattern": "www.xn--sueoandino-v9a.org", "custom_domain": true }
+  ]
 }
